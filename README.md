@@ -2,7 +2,6 @@
 
 <p align="center"><strong>简体中文</strong> · <a href="https://github.com/Icecube-Ss/Icecube-Ss/blob/main/README.en.md">English</a> · <a href="https://github.com/Icecube-Ss/Icecube-Ss/blob/main/README.ja.md">日本語</a> · <a href="https://github.com/Icecube-Ss/Icecube-Ss/blob/main/README.ko.md">한국어</a> · <a href="https://github.com/Icecube-Ss/Icecube-Ss/blob/main/README.fr.md">Français</a></p>
 
-<p align="center">我做了两个小工具，给 AI 分工、跟进任务。</p>
 
 <a href="https://github.com/Icecube-Ss/agent-orchestra"><img src="assets/orchestra.svg" width="100%" alt="Agent Orchestra"></a>
 
