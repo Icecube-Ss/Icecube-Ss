@@ -5,7 +5,7 @@
 
 <a href="https://github.com/Icecube-Ss/agent-orchestra"><img src="assets/orchestra.svg" width="100%" alt="Agent Orchestra"></a>
 
-**这次谁来写，谁来复核？** 我把「Codex 写代码，ZCode 独立复核」存成一张协作卡片，下次发任务时直接选。
+**这次谁来写，谁来复核？** 我把多Agent的分工合作，存成一张协作卡片，不再依赖外部软件直接在官方Agent会话区就能完成，下次发任务时直接选。
 
 [项目主页](https://github.com/Icecube-Ss/agent-orchestra) · [快速开始](https://github.com/Icecube-Ss/agent-orchestra#%E5%BF%AB%E9%80%9F%E5%BC%80%E5%A7%8B) · [功能图集](https://github.com/Icecube-Ss/agent-orchestra/blob/main/docs/gallery.md)
 
