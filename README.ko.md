@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/icecube.svg" width="100%" alt="Icecube-Ss · Designed for Inspiration"></p>
+<p align="center"><img src="assets/icecube-inspiration.svg" width="100%" alt="Icecube-Ss · Designed for Inspiration"></p>
 
 <p align="center"><a href="https://github.com/Icecube-Ss">简体中文</a> · <a href="https://github.com/Icecube-Ss/Icecube-Ss/blob/main/README.en.md">English</a> · <a href="https://github.com/Icecube-Ss/Icecube-Ss/blob/main/README.ja.md">日本語</a> · <strong>한국어</strong> · <a href="https://github.com/Icecube-Ss/Icecube-Ss/blob/main/README.fr.md">Français</a></p>
 
