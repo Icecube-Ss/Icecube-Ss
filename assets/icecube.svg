@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1080" height="320" viewBox="0 0 1080 320" role="img" aria-labelledby="banner-title">
-<title id="banner-title">Icecube-Ss · AI agent tools</title>
+<title id="banner-title">Icecube-Ss · Designed for Inspiration</title>
 <defs>
   <linearGradient id="night" x2="1" y2=".6">
     <stop stop-color="#101734"/><stop offset=".45" stop-color="#101e40"/><stop offset="1" stop-color="#112e4b"/>
@@ -220,7 +220,7 @@
   </g>
   <g transform="translate(66 84)">
     <path stroke="#89eff1" stroke-linejoin="round" fill="none" stroke-width="2.8" d="M19 0 38 10 38 31 19 41 0 31V10Z M0 10 19 20 38 10 M19 20V41"/>
-    <text font-family="Arial,Helvetica,sans-serif" font-size="25" font-weight="700" letter-spacing="4.1" fill="#8be9ee" x="58" y="29">AI AGENT TOOLS</text>
+    <text font-family="Arial,Helvetica,sans-serif" font-size="25" font-weight="700" letter-spacing="2.6" fill="#8be9ee" x="58" y="29">DESIGNED FOR INSPIRATION</text>
   </g>
   <text x="58" y="224" fill="url(#title)" font-family="Arial,Helvetica,sans-serif" font-weight="700" font-size="96" letter-spacing="-2.2">Icecube-Ss</text>
 </g>

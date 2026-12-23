@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/icecube.svg" width="100%" alt="Icecube-Ss · AI agent tools"></p>
+<p align="center"><img src="assets/icecube.svg" width="100%" alt="Icecube-Ss · Designed for Inspiration"></p>
 
 <p align="center"><a href="https://github.com/Icecube-Ss">简体中文</a> · <a href="https://github.com/Icecube-Ss/Icecube-Ss/blob/main/README.en.md">English</a> · <strong>日本語</strong> · <a href="https://github.com/Icecube-Ss/Icecube-Ss/blob/main/README.ko.md">한국어</a> · <a href="https://github.com/Icecube-Ss/Icecube-Ss/blob/main/README.fr.md">Français</a></p>
 
